@@ -1,30 +1,44 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Twin Bridges Night City — AWS VPC Peering Visual</title><link rel="stylesheet" href="style.css"></head><body><div class="wrap">
-<header><div class="kicker">AWS VPC Peering • Sample 3</div><h1>🌉 Twin Bridges Night City</h1>
-<p class="tag">Dark neon twin bridges — eye-catching<br>Your account VPC 1 + VPC 2 ↔ Third-party VPC 3 — by LearnAndBuildWithRutuja</p></header>
-<div class="controls"><button id="play">▶ Start Full Journey</button><button id="back">← Back</button><button id="next">Next →</button></div>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VPC Peering Visual — Rutuja's Cloud Society</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="wrap">
+<header>
+  <div class="kicker">THE BIG PICTURE</div>
+  <h1>A tiny story. Two societies.<br>One private bridge.</h1>
+  <p class="tag">Ravi's society has two buildings. The neighbour society has one. Follow the private bridges, signboards and gate guards to see how AWS VPC Peering works — one piece at a time.</p>
+  <div class="meta"><span id="statusPill">Societies built</span><b id="stepPill">Step 1 of 9</b></div>
+</header>
+<div class="controls"><button id="play">▶ Start Full Story</button><button id="back">← Back</button><button id="next">Next →</button></div>
 <div class="progress"><div id="bar"></div></div>
-<section class="stage"><div class="cloud">☁️ AWS Cloud</div><div class="diagram">
- <div class="account"><h3>👤 Your account</h3>
-  <div class="vpc node" data-node="vpc1"><b>VPC 1</b><div class="cidr">10.0.0.0/16</div><div class="instances">▦▦</div>Instances</div>
-  <div class="vpc node" data-node="vpc2"><b>VPC 2</b><div class="cidr">10.1.0.0/16</div><div class="instances">▦▦</div>Instances</div>
- </div>
- <div class="peers">
-  <div class="peer node" data-node="peer1"><div class="circle">⇄</div><span>VPC peering<br>connection 1</span></div>
-  <div class="peer node" data-node="peer2"><div class="circle">⇄</div><span>VPC peering<br>connection 2</span></div>
- </div>
- <div class="account"><h3>🏢 Third-party account</h3>
-  <div class="vpc node" data-node="vpc3" style="margin-top:110px"><b>VPC 3</b><div class="cidr">10.2.0.0/16</div><div class="instances">▦▦</div>Instances</div>
- </div>
-</div>
-<div class="stepbox"><div id="stepLabel"></div><h2 id="stepTitle"></h2></div><div id="dots"></div>
+<section class="stage">
+  <div class="stagehead"><span>LIVE NETWORK MAP</span><b id="mapLabel">Step 1 · Two societies, three buildings</b></div>
+  <div class="diagram" id="diagram">
+    <div class="packet" id="packet">✉️</div>
+    <div class="society yours">
+      <h3>🏡 Your account <small>Ravi's society</small></h3>
+      <div class="building node" data-node="vpc1"><div class="roof">🏠</div><b>VPC 1</b><div class="cidr">10.0.0.0/16</div><div class="flats">▦ ▦ ▦</div><span>Instances · flats</span></div>
+      <div class="building node" data-node="vpc2"><div class="roof">🏠</div><b>VPC 2</b><div class="cidr">10.1.0.0/16</div><div class="flats">▦ ▦ ▦</div><span>Instances · flats</span></div>
+    </div>
+    <div class="bridges">
+      <div class="bridge node" data-node="peer1"><div class="arch">🌉</div><div class="road"></div><span>VPC peering<br>connection 1</span><em id="peer1state">not built yet</em></div>
+      <div class="bridge node" data-node="peer2"><div class="arch">🌉</div><div class="road"></div><span>VPC peering<br>connection 2</span><em id="peer2state">not built yet</em></div>
+    </div>
+    <div class="society theirs">
+      <h3>🏢 Third-party account <small>Neighbour society</small></h3>
+      <div class="building node tall" data-node="vpc3"><div class="roof">🏢</div><b>VPC 3</b><div class="cidr">10.2.0.0/16</div><div class="flats">▦ ▦ ▦</div><span>Instances · flats</span></div>
+    </div>
+  </div>
+  <div class="created">Created by Rutuja Naik · LearnAndBuildWithRutuja</div>
 </section>
-<section class="panels">
- <div class="card"><h4>👀 What is happening now</h4><p id="now"></p></div>
- <div class="card"><h4>💡 Why it matters</h4><p id="why"></p></div>
- <div class="card"><h4>📌 Remember this</h4><p id="rem"></p></div>
+<section class="story">
+  <div class="stepkicker" id="stepKicker">STEP 01 · START HERE</div>
+  <h2 id="stepTitle"></h2>
+  <div class="panels">
+    <div class="card plain"><h4>💬 In plain words</h4><p id="plain"></p></div>
+    <div class="card tech"><h4>🏷️ Technical name</h4><p id="tech"></p><pre id="term"></pre></div>
+    <div class="card watch"><h4>👀 Watch the picture</h4><p id="watch"></p></div>
+  </div>
+  <div class="navrow"><span id="counter">1 / 9</span><div id="dots"></div></div>
 </section>
-<section class="terminals"><div><h4>⌨️ Terraform / Terminal</h4><pre id="term"></pre></div>
-<div><h4>📜 Log stream</h4><pre id="log"></pre></div></section>
-<footer>One pair = one peering connection · Routes both sides · Private IPs only<br>LearnAndBuildWithRutuja</footer>
+<footer>Learning illustration, not an AWS deployment blueprint. Real networks need carefully planned routes and security rules.<br><b>One pair = one peering connection · Routes both sides · Private IPs only</b></footer>
 </div><script src="script.js"></script></body></html>

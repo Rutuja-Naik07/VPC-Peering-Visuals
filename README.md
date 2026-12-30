@@ -1,10 +1,9 @@
-# Twin Bridges Night City — AWS VPC Peering Visual (Sample 3)
+# VPC Peering — Rutuja's Cloud Society (Sample 5)
 
-Dark neon twin bridges — eye-catching
+Same format as VPC-Visuals (Cloud Society): THE BIG PICTURE story header, LIVE NETWORK MAP, 9 steps, and the 3 panels in sync — **In plain words / Technical name / Watch the picture**.
 
-Flow (like Rutuja's diagram): **Your account — VPC 1 (10.0.0.0/16) + VPC 2 (10.1.0.0/16)** ↔ two separate **VPC peering connections** ↔ **Third-party account — VPC 3 (10.2.0.0/16)**.
+Story: Ravi's society (Your account — VPC 1 10.0.0.0/16 + VPC 2 10.1.0.0/16) ↔ two separate VPC peering connections ↔ Neighbour society (Third-party account — VPC 3 10.2.0.0/16).
 
-8 steps: two accounts → CIDR check → request VPC1↔VPC3 → accept → second bridge VPC2↔VPC3 → route tables both sides → security groups + private ping → not transitive.
-3 panels below stay in sync: What is happening now / Why it matters / Remember this. Click nodes, Play, Back/Next, arrow keys.
+9 steps: two societies → CIDR check → request VPC1↔VPC3 → neighbour accepts → second bridge VPC2↔VPC3 → route signboards both sides → security-group gate guards → private ping → not transitive.
 
-CIDRs are example values. By LearnAndBuildWithRutuja.
+Click buildings/bridges, Play, Back/Next, dots, arrow keys. CIDRs are example values. By LearnAndBuildWithRutuja.
