@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Twin Bridges Night City — AWS VPC Peering Visual</title><link rel="stylesheet" href="style.css"></head><body><div class="wrap">
+<header><div class="kicker">AWS VPC Peering • Sample 3</div><h1>🌉 Twin Bridges Night City</h1>
+<p class="tag">Dark neon twin bridges — eye-catching<br>Your account VPC 1 + VPC 2 ↔ Third-party VPC 3 — by LearnAndBuildWithRutuja</p></header>
+<div class="controls"><button id="play">▶ Start Full Journey</button><button id="back">← Back</button><button id="next">Next →</button></div>
+<div class="progress"><div id="bar"></div></div>
+<section class="stage"><div class="cloud">☁️ AWS Cloud</div><div class="diagram">
+ <div class="account"><h3>👤 Your account</h3>
+  <div class="vpc node" data-node="vpc1"><b>VPC 1</b><div class="cidr">10.0.0.0/16</div><div class="instances">▦▦</div>Instances</div>
+  <div class="vpc node" data-node="vpc2"><b>VPC 2</b><div class="cidr">10.1.0.0/16</div><div class="instances">▦▦</div>Instances</div>
+ </div>
+ <div class="peers">
+  <div class="peer node" data-node="peer1"><div class="circle">⇄</div><span>VPC peering<br>connection 1</span></div>
+  <div class="peer node" data-node="peer2"><div class="circle">⇄</div><span>VPC peering<br>connection 2</span></div>
+ </div>
+ <div class="account"><h3>🏢 Third-party account</h3>
+  <div class="vpc node" data-node="vpc3" style="margin-top:110px"><b>VPC 3</b><div class="cidr">10.2.0.0/16</div><div class="instances">▦▦</div>Instances</div>
+ </div>
+</div>
+<div class="stepbox"><div id="stepLabel"></div><h2 id="stepTitle"></h2></div><div id="dots"></div>
+</section>
+<section class="panels">
+ <div class="card"><h4>👀 What is happening now</h4><p id="now"></p></div>
+ <div class="card"><h4>💡 Why it matters</h4><p id="why"></p></div>
+ <div class="card"><h4>📌 Remember this</h4><p id="rem"></p></div>
+</section>
+<section class="terminals"><div><h4>⌨️ Terraform / Terminal</h4><pre id="term"></pre></div>
+<div><h4>📜 Log stream</h4><pre id="log"></pre></div></section>
+<footer>One pair = one peering connection · Routes both sides · Private IPs only<br>LearnAndBuildWithRutuja</footer>
+</div><script src="script.js"></script></body></html>
